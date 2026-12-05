@@ -4,7 +4,6 @@ Name: ASHOK S
 
 Reg no: 212224040031
 
-DATE:05:12:2026
 # Algorithm or Steps Involved:
 <ol>
   <li>Define the initial state</li>
